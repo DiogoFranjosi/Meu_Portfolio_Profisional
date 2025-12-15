@@ -64,4 +64,4 @@ Se quiser saber mais ou tiver interesse em entrar em contato, aqui estão meus l
 Sou estudante de Análise e Desenvolvimento de Sistemas na UNIP, com formação técnica pelo ITB. Tenho experiência acadêmica e prática em desenvolvimento Web (Front e Back-End), Mobile e Análise de Dados. Atualmente trabalho como Desenvolvedor Júnior na ItPower e sou Aspirante a Oficial R2 da arma de Comunicações pelo Exército Brasileiro.
 
 ## Acesse meu portfólio aqui:
-https://portfolio-bay-alpha-24.vercel.app/
+https://meu-portfolio-profisional.vercel.app/
